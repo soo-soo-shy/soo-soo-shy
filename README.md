@@ -1,3 +1,3 @@
 All drawings are welcome!
 
-![image alt](https://github.com/soo-soo-shy/soo-soo-shy/blob/d67fa3e2118950cf69e8f10497ac3f13e2b1442e/Untitled169_20260423235110.png)
+![image alt](https://cdn.phototourl.com/anon/2026-12-03-2d2c2afc-fec6-45ff-a6bc-2047636bad1e.png)
